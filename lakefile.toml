@@ -9,12 +9,12 @@ leanOptions = [
 [[require]]
 name = "HexBareissTheory"
 git = "https://github.com/leanprover/hex-bareiss-theory.git"
-rev = "v0.11.0"
+rev = "v0.12.0"
 
 [[require]]
 name = "HexGramSchmidt"
 git = "https://github.com/leanprover/hex-gram-schmidt.git"
-rev = "v0.11.0"
+rev = "v0.12.0"
 
 [[require]]
 name = "mathlib"
